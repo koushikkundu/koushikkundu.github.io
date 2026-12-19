@@ -1,0 +1,9 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Hide the View on GitHub / downloads section */
+#downloads {
+  display: none;
+}
