@@ -7,7 +7,31 @@
 #downloads {
   display: none;
 }
+
+/* Remove the dashed green line under the main header */
 header {
   border-bottom: none;
   padding-bottom: 8px;
+}
+
+/* Tighten the gap between section headings and their content */
+#main_content h2 {
+  margin-top: 28px;
+  margin-bottom: 6px;
+}
+
+#main_content h3 {
+  margin-top: 12px;
+  margin-bottom: 6px;
+}
+
+/* Keep the first heading ("About Me") closer to the top header */
+#main_content h2:first-child {
+  margin-top: 10px;
+}
+
+/* Remove extra top margin on paragraphs and lists right after a heading */
+#main_content p,
+#main_content ul {
+  margin-top: 0;
 }
